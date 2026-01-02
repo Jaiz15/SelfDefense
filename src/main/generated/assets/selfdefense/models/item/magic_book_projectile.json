@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "selfdefense:item/magic_book_projectile"
+  }
+}

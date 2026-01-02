@@ -1,0 +1,10 @@
+{
+  "item.selfdefense.magic_book": "Magic Book",
+  "item.selfdefense.ice_shield": "Ice Shield",
+  "item.selfdefense.claymore": "The Claymore",
+  "item.selfdefense.boom_stick": "Boom Stick",
+  "item.selfdefense.air_raid": "Air Raid",
+  "entity.selfdefense.magic_book_projectile": "Solar Charge",
+  "entity.selfdefense.boom_stick_projectile": "Boom Boom",
+  "itemgroup.selfdefense": "Self Defense"
+}

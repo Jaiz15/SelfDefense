@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "selfdefense",
+	"version": "${version}",
+	"name": "SelfDefense",
+	"description": "idk whatever",
+	"authors": [
+		"Jaiz"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/selfdefense/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"jaiz.selfdefense.SelfDefense"
+		],
+		"client": [
+			"jaiz.selfdefense.SelfDefenseClient"
+		],
+		"fabric-datagen": [
+			"jaiz.selfdefense.SelfDefenseDataGenerator"
+		]
+	},
+	"mixins": [
+		"selfdefense.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.3",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}

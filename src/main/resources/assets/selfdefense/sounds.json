@@ -1,0 +1,50 @@
+{
+  "aura_sound": {
+    "subtitle": "sounds.selfdefense.aura_sound",
+    "sounds": [
+      "selfdefense:aura_sound"
+    ]
+  },
+  "book_charged": {
+    "subtitle": "sounds.selfdefense.book_charged",
+    "sounds": [
+      "selfdefense:book_charged"
+    ]
+  },
+  "claymore_swing": {
+    "subtitle": "sounds.selfdefense.claymore_swing",
+    "sounds": [
+      "selfdefense:claymore_hit_01",
+      "selfdefense:claymore_hit_02",
+      "selfdefense:claymore_hit_03"
+    ]
+  },
+  "book_charging_02": {
+    "subtitle": "sounds.selfdefense.book_charging_02",
+    "sounds": [
+      "selfdefense:book_charging_02"
+    ]
+  },
+  "book_shot": {
+    "subtitle": "sounds.selfdefense.book_shot",
+    "sounds": [
+      "selfdefense:book_shot_01",
+      "selfdefense:book_shot_02",
+      "selfdefense:book_shot_03"
+    ]
+  },
+  "boom_stick": {
+    "subtitle": "sounds.selfdefense.boom_stick_shoots",
+    "sounds": [
+      "selfdefense:boom_stick_01",
+      "selfdefense:boom_stick_02",
+      "selfdefense:boom_stick_03"
+    ]
+  },
+  "air_raid": {
+    "subtitle": "sounds.selfdefense.air_raid_siren",
+    "sounds": [
+      "selfdefense:air_raid"
+    ]
+  }
+}
